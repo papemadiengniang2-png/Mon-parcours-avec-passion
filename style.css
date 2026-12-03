@@ -70,14 +70,14 @@
             border-radius: 8px;
         }
         .jjjj{
-            background-image: url(sadio\ mane.jpeg);
+            background-image: url(Mon\ image.jpeg);
             background-position: center;
             background-repeat: no-repeat;
             background-size: cover;
             border-radius: 10px;
             box-shadow: 0 0 2px;
             width: 300px;
-            height: 200px;
+            height: 300px;
         }
         .kkk{
             display: flex;
@@ -330,14 +330,14 @@
             text-align: center;
         }
         .jjjj{
-            background-image: url(sadio\ mane.jpeg);
+            background-image: url(Mon\ image.jpeg);
             background-position: center;
             background-repeat: no-repeat;
             background-size: cover;
             border-radius: 10px;
             box-shadow: 0 0 2px;
             width: 300px;
-            height: 200px;
+            height: 300px;
             margin-top: 20px;
         }
          .www{
@@ -358,6 +358,14 @@
             gap: 10px;
             margin-top: 20px;
             padding: 0 20px 0 20px;
+        }
+        .zzz{
+            
+            background-color: white;
+            height: 90px;
+            text-align: center;
+            border-radius: 10px;
+            line-height: 13px;
         }
         .po{
             height: max-content;
@@ -459,14 +467,14 @@
             text-align: center;
         }
         .jjjj{
-            background-image: url(sadio\ mane.jpeg);
+            background-image: url(Mon\ image.jpeg);
             background-position: center;
             background-repeat: no-repeat;
             background-size: cover;
             border-radius: 10px;
             box-shadow: 0 0 2px;
             width: 300px;
-            height: 200px;
+            height: 300px;
             margin-top: 20px;   
         }
          .www{
@@ -515,13 +523,13 @@
             margin-top: 20px;
         }
         .vvv{
-            height: 150px;
+            height: 200px;
             border: 1px solid white;
             background-color: white;
             border-radius: 8px;
         }
         .vvvi{
-            height: 300px;
+            height: 340px;
             border: 1px solid white;
             background-color: white;
             border-radius: 8px;
