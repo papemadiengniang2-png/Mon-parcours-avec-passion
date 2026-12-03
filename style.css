@@ -25,6 +25,9 @@
             display: flex;
             align-items: center;
         }
+        .accho:hover{
+            text-decoration: underline;
+        }
         .ccc{
             height: 50px;
             border: 1px solid white;
@@ -149,9 +152,7 @@
             border-radius: 8px;
             transition: 0.5s ease;
         }
-        .vvvi:hover{
-            transform: scale(1.1);
-        } 
+         
         .www{
             display: grid;
             grid-template-columns: repeat(2,1fr);
@@ -287,6 +288,9 @@
             display: flex;
             flex-direction: column;
         }
+        .accho:hover{
+            text-decoration: underline;
+        }
         .kkk{
             display: flex;
             flex-direction: column;
@@ -406,9 +410,7 @@
             border-radius: 8px;
             transition: 0.5s ease;
         }
-        .vvvi:hover{
-            transform: scale(1.1);
-        }
+        
         }
         
 
@@ -423,6 +425,9 @@
             display: flex;
             justify-content: space-around;
             align-items: center;
+        }
+        .accho:hover{
+            text-decoration: underline;
         }
         .kkk{
             display: flex;
